@@ -33,7 +33,7 @@ internal static class ScrapHooks
         hooks.Patch(typeof(ScrapHooks), typeof(AE_DropFurnitureRemoveGet), nameof(AE_DropFurnitureRemoveGet.Run),
             prefix: nameof(OpenDemolish), finalizer: nameof(CloseScrap), done: "hooked the demolish action", consequence: "the demolish action works as in the unmodded game");
         hooks.Patch(typeof(ScrapHooks), typeof(DropItemManager), nameof(DropItemManager.DropItemAtPosition),
-            new[] { typeof(Vector3), typeof(int), typeof(int), typeof(int), typeof(int), typeof(int) },
+            new[] { typeof(Vector3), typeof(int), typeof(int), typeof(int), typeof(int), typeof(int), typeof(bool), typeof(float), typeof(bool) },
             prefix: nameof(PlaceInstead), done: "hooked the ground drop", consequence: "the ground drop works as in the unmodded game");
         hooks.Patch(typeof(ScrapHooks), typeof(AE_OpenItemPackageByConfig), nameof(AE_OpenItemPackageByConfig.Run),
             prefix: nameof(OpenScrap), finalizer: nameof(CloseScrap), done: "hooked the scrap action", consequence: "the scrap action works as in the unmodded game");
@@ -140,7 +140,7 @@ internal static class ScrapHooks
     {
         var ownerId = destination == Destination.Trunk ? VehicleConfig.TrunkOwnerId : scrap.RoleId;
 
-        return scrap.Items.TryAddItemToBag(ownerId, itemConfigId, count, startTime, timeLeft, 0, 1f, null, 0, null, null, 0, 0, false, false, false, false, 0);
+        return scrap.Items.TryAddItemToBag(ownerId, itemConfigId, count, startTime, timeLeft, 0, 1f, null, 0, null, null, 0, 0, false, false, false, false, 0, 0, false);
     }
 
     /// <summary>
