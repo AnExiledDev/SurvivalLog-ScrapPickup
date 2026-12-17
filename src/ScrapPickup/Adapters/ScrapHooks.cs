@@ -87,11 +87,7 @@ internal static class ScrapHooks
         }
     }
 
-    /// <summary>
-    /// The scrap actions (回收 and 努力拆除) run effects 127-131. Other effects that also remove furniture, such as taking
-    /// a loaf of bread (拿走, 9083), are not scrap and keep the game's handling.
-    /// </summary>
-    private static bool IsScrapAction(Config_Action? action) => action != null && action.EffectConfigID is >= 127 and <= 131;
+    private static bool IsScrapAction(Config_Action? action) => action != null && ScrapActions.IsScrap(action.EffectConfigID);
 
     private static void CloseScrap()
     {

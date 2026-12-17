@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.7
+
+- Made for Survival Log 1.2.24330.
+- Scrapping Discarded Glass Bottles now puts the materials in your trunk or backpack too, like any other scrap.
+
 ## 0.1.6
 
 - Made for Survival Log 1.2.24311.
