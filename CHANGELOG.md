@@ -2,7 +2,8 @@
 
 ## 0.1.7
 
-- Made for Survival Log 1.2.24330.
+- **Warning:** needs Exiled's Toolkit 0.19.0 or newer. Update the Toolkit first.
+- Made for Survival Log 1.2.24402.
 - Scrapping Discarded Glass Bottles now puts the materials in your trunk or backpack too, like any other scrap.
 
 ## 0.1.6
