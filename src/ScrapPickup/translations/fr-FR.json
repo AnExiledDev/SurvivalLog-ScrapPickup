@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "language": "fr-FR",
+  "name": "Français",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "ScrapPickup.about.Name": {
+      "en": "Scrap Pickup",
+      "zh": "回收拾取",
+      "text": "Scrap Pickup"
+    },
+    "ScrapPickup.about.Description": {
+      "en": "Items from furniture you scrap or demolish go into your trunk or backpack instead of falling on the ground. While exploring, items go to your trunk or shopping cart first. At home, items go to your backpack.",
+      "zh": "回收或拆除家具得到的物品会放进后备箱或背包，不再掉在地上。外出探索时先放进后备箱或购物车，在家时放进背包。",
+      "text": "Les objets des meubles que vous recyclez ou démolissez vont dans votre coffre ou votre sac à dos au lieu de tomber au sol. En exploration, ils vont d'abord dans votre coffre ou votre caddie. Chez vous, ils vont dans votre sac à dos."
+    },
+    "ScrapPickup.config.Scrap.Enabled": {
+      "en": "Turns Scrap Pickup on and off. When false, items from furniture you scrap or demolish drop like they do without the mod.",
+      "zh": "设为 true 时启用 Scrap Pickup。设为 false 时，回收或拆除家具得到的物品和没装本模组时一样掉在地上。",
+      "text": "Active ou désactive Scrap Pickup. Si false, les objets des meubles que vous recyclez ou démolissez tombent au sol, comme sans le mod."
+    },
+    "ScrapPickup.config.Scrap.ToTrunk": {
+      "en": "When true, items from furniture you scrap or demolish while exploring go to your trunk or shopping cart first, then your backpack. When false, or when you are at home, items go to your backpack. Items drop on the ground only when nothing has room.",
+      "zh": "设为 true 时，外出探索时回收或拆除家具得到的物品会先放进后备箱或购物车，再放进背包。设为 false 或在家时，物品会放进背包。只有都放不下时，物品才会掉在地上。",
+      "text": "Si true, les objets des meubles que vous recyclez ou démolissez en exploration vont d'abord dans votre coffre ou votre caddie, puis dans votre sac à dos. Si false, ou quand vous êtes chez vous, ils vont dans votre sac à dos. Les objets tombent au sol seulement quand il n'y a plus de place nulle part."
+    }
+  }
+}

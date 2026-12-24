@@ -17,7 +17,7 @@ The backpack counts as full when it has no free slot or when the item would put 
 
 Scrap Pickup adds nothing to your save and does not edit game files. You can remove it at any time.
 
-Works in English and Chinese.
+Works in English and Chinese. On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's Language setting.
 
 [size=5]Known issues[/size]
 Items stored inside a piece of furniture (a cabinet's contents, for example) still drop on the ground when you demolish it. Only the materials the furniture breaks down into are put away.
@@ -27,7 +27,7 @@ Items stored inside a piece of furniture (a cabinet's contents, for example) sti
 
 [size=5]Requirements[/size]
 [list]
-[*]Survival Log 1.2.24402. A game update can break it until the mod is updated.[/*]
+[*]Survival Log 1.2.24806. A game update can break it until the mod is updated.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]. Install it first.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.19.0 or newer. Scrap Pickup does not load without it. The Toolkit is what makes a setting you change on the Mod Manager's Mods screen apply without restarting the game.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.[/*]
@@ -71,7 +71,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-ScrapPick
 
 Scrap Pickup 不会往存档里添加任何内容，也不会修改游戏文件，随时可以移除。
 
-支持英文和中文。
+支持英文和中文。在 Mod Manager 的「模组」界面，设置支持英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译，需要 Exiled's Toolkit 0.47.0 或更高版本。游戏没有法语翻译包，想用法语请在 Toolkit 的「Language」设置中选择。
 
 [size=5]已知问题[/size]
 拆除家具时，家具里存放的物品（比如柜子里的东西）仍会掉在地上。只有家具拆出来的材料会被收好。
@@ -80,7 +80,7 @@ Scrap Pickup 不会往存档里添加任何内容，也不会修改游戏文件�
 
 [size=5]前置要求[/size]
 [list]
-[*]Survival Log 1.2.24402。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
+[*]Survival Log 1.2.24806。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]，请先安装。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.19.0 或更新版本。没有它本模组不会加载。它让在 Mod Manager 的「模组」界面修改的设置无需重启游戏即可生效。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里用它的「模组」界面修改每项设置，并看到每项的说明，不用打开配置文件。[/*]
